@@ -59,7 +59,7 @@ print("d:", d)
 ## Result
 Thus, the Python program to evaluate and print the results of boolean and arithmetic expressions involving True and False was successfully executed and verified.
 
-#3. Datatypes-Character Literal in Python
+# 3. Datatypes-Character Literal in Python
 
 ## 🎯 Aim
 To write a Python program that prints the characters `'T'` and `'a'` using character literals.
@@ -110,7 +110,7 @@ print(x.imag)
 ## Result
 Thus, the Python program to read two integers, create a complex number using complex(a, b), and print the complex number along with its real (x.real) and imaginary (x.imag) parts was successfully executed and verified.
 
-#5. Datatypes-Read and Print a String in Python
+# 5. Datatypes-Read and Print a String in Python
 
 ## 🎯 Aim
 To write a Python program to read a string from the user and then print it.
